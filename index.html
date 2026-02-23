@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaks Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Breaks Calculator</h1>
+    <form>
+        <label>
+            Work from
+            <input type="text" name="from" placeholder="00:00" pattern="^([0-1]?\d|2[0-3]):[0-5]\d$">
+        </label>
+        <label>
+            Work until
+            <input type="text" name="until" placeholder="00:00" pattern="^([0-1]?\d|2[0-3]):[0-5]\d$">
+        </label>
+        <button type="submit">Calculate</button>
+    </form>
+    <div id="output"></div>
+    <script src="script.js"></script>
+</body>
+</html>

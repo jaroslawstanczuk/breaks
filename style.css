@@ -1,0 +1,26 @@
+body {
+    margin: 50px;
+    font-family: sans-serif;
+}
+
+#output {
+    margin-top: 30px;
+}
+
+.m15 {
+    font-weight: 700;
+    margin: 5px;
+    padding: 10px;
+    border: solid 3px red;
+    background-color: orange;
+    border-radius: 50%;
+}
+
+.m30, .m45 {
+    font-weight: 700;
+    margin: 5px;
+    padding: 10px;
+    border: solid 3px orange;
+    background-color: yellow;
+    border-radius: 50%;
+}
